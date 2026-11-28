@@ -242,6 +242,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>Sitio web oficial</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'La máquina virtual del lenguaje de programación <1>Io</1>, compilada a WebAssembly y ejecutada completamente en el navegador. El código de Io puede llamar a JavaScript y al DOM.',
+    link: '<1> <2>Página web oficial de Io</2> </1> <3> <4>Repositorio de Io en GitHub</4> </3> <5> <6>@iolanguage/io en npm</6> </5> <7> <8>Documentación de LiveCodes</8> </7> <9> <10>Cargar plantilla de inicio</10> </9>',
+    name: 'Io',
+  },
   janetWasm: {
     desc: 'El intérprete de <1>Janet</1> se compila a WebAssembly y se ejecuta íntegramente en el navegador. Admite entrada estándar y códigos de salida reales.',
     link: '<1><2>Página web oficial de Janet</2></1> <3> <4>Documentación de Janet</4> </3> <5> <6>Aprende X en Y minutos, donde X = Janet</6> </5> <7> <8>Documentación de LiveCodes</8> </7> <9> <10>Cargar plantilla de inicio</10> </9>',
@@ -278,6 +283,11 @@ const languageInfo: I18nLangInfoTranslation = {
       'Compilador de Julia y Julia Base ejecutándose en WASM, utilizando <1>julia-wasm</1> adaptado por <2>polylang.io</2>.',
     link: '<1> <2>Sitio web oficial de Julia</2> </1> <3> <4>Documentación de Julia</4> </3> <5> <6>Aprende X en Y minutos, donde X=Julia</6> </5> <7> <8>Cargar plantilla inicial</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'Kotlin se compila en el navegador con el compilador real de Kotlin (K2), compilado como un módulo WebAssembly. Emite JavaScript por defecto, o WebAssembly cuando el destino se establece en wasm. El programa se ejecuta en la página de resultados. No se envía nada a un servidor.',
+    link: '<1> <2>Sitio web oficial de Kotlin</2> </1> <3> <4>Documentación de Kotlin</4> </3> <5> <6>Aprende X en Y minutos, donde X=Kotlin</6> </5> <7> <8>Documentación de LiveCodes</8> </7> <9> <10>Cargar plantilla inicial</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: 'Es CSS, con un poco más.',

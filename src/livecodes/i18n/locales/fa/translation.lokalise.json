@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "شروع کننده Imba"
   },
+  "templates.starter.io": {
+    "translation": "شروع کننده Io"
+  },
   "templates.starter.janet-wasm": {
     "translation": "شروع کننده Janet (Wasm)"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "شروع کننده Knockout"
+  },
+  "templates.starter.kotlin": {
+    "translation": "شروع کننده Kotlin"
   },
   "templates.starter.lit": {
     "translation": "شروع کننده Lit"

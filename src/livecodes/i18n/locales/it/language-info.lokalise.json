@@ -432,6 +432,15 @@
   "imba.name": {
     "translation": "Imba"
   },
+  "io.desc": {
+    "translation": "La macchina virtuale del linguaggio di programmazione <tag-1>Io</tag-1>, compilata in WebAssembly ed eseguita interamente nel browser. Il codice Io può chiamare JavaScript e il DOM."
+  },
+  "io.link": {
+    "translation": "<tag-1> <tag-2>Sito web ufficiale di Io</tag-2> </tag-1> <tag-3> <tag-4>Repository GitHub di Io</tag-4> </tag-3> <tag-5> <tag-6>@iolanguage/io su npm</tag-6> </tag-5> <tag-7> <tag-8>Documentazione di LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>Carica il modello di avvio</tag-10> </tag-9>"
+  },
+  "io.name": {
+    "translation": "Io"
+  },
   "janetWasm.desc": {
     "translation": "L'interprete di <tag-1>Janet</tag-1> è compilato in WebAssembly ed eseguito interamente nel browser. Supporta input standard e codici di uscita reali."
   },
@@ -497,6 +506,15 @@
   },
   "julia.name": {
     "translation": "Julia"
+  },
+  "kotlin.desc": {
+    "translation": "Kotlin viene compilato nel browser dal vero compilatore Kotlin (K2), realizzato come modulo WebAssembly. Emette JavaScript per impostazione predefinita, o WebAssembly quando il target è impostato su wasm. Il programma viene eseguito nella pagina dei risultati. Nulla viene inviato a un server."
+  },
+  "kotlin.link": {
+    "translation": "<tag-1> <tag-2>Sito ufficiale di Kotlin</tag-2> </tag-1> <tag-3> <tag-4>Documentazione di Kotlin</tag-4> </tag-3> <tag-5> <tag-6>Impara X in Y minuti, dove X=Kotlin</tag-6> </tag-5> <tag-7> <tag-8>Documentazione di LiveCodes</tag-8> </tag-7> <tag-9> <tag-10>Carica modello di partenza</tag-10> </tag-9>"
+  },
+  "kotlin.name": {
+    "translation": "Kotlin"
   },
   "less.desc": {
     "translation": "È CSS, con un po' di più."

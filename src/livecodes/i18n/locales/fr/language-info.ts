@@ -242,6 +242,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>Site officiel</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'La machine virtuelle du langage de programmation <1>Io</1>, compilée en WebAssembly et exécutée entièrement dans le navigateur. Le code Io peut appeler JavaScript et le DOM.',
+    link: "<1> <2>Site officiel de Io</2> </1> <3> <4>Dépôt GitHub d'Io</4> </3> <5> <6>@iolanguage/io sur npm</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>",
+    name: 'Io',
+  },
   janetWasm: {
     desc: "L'interpréteur <1>Janet</1> compilé en WebAssembly s'exécute entièrement dans le navigateur. Il prend en charge l'entrée standard et les véritables codes de sortie.",
     link: '<1><2>Site officiel de Janet</2></1> <3> <4>Documentation Janet</4> </3> <5> <6>Apprenez X en Y minutes, où X = Janet</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>',
@@ -278,6 +283,11 @@ const languageInfo: I18nLangInfoTranslation = {
       "Compilateur Julia et Julia Base s'exécutant sur WASM, utilisant <1>julia-wasm</1> adapté par <2>polylang.io</2>.",
     link: '<1> <2>Site officiel de Julia</2> </1> <3> <4>Documentation de Julia</4> </3> <5> <6>Apprenez X en Y minutes, où X=Julia</6> </5> <7> <8>Charger le modèle de démarrage</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: "Kotlin est compilé dans le navigateur par le véritable compilateur Kotlin (K2), construit sous forme de module WebAssembly. Il génère du JavaScript par défaut, ou du WebAssembly lorsque la cible est définie sur wasm. Le programme s'exécute dans la page de résultats. Rien n'est envoyé à un serveur.",
+    link: '<1> <2>Site officiel de Kotlin</2> </1> <3> <4>Documentation de Kotlin</4> </3> <5> <6>Apprenez X en Y minutes, où X=Kotlin</6> </5> <7> <8>Documentation de LiveCodes</8> </7> <9> <10>Charger le modèle de démarrage</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: "C'est du CSS, avec juste un peu plus.",

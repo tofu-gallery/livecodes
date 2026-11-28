@@ -242,6 +242,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>Hivatalos weboldal</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'Az <1>Io</1> programozási nyelv virtuális gépe, WebAssembly-re fordítva, amely teljes egészében a böngészőben fut. Az Io-kód JavaScriptet és a DOM-ot hívhat.',
+    link: '<1> <2>Az Io hivatalos weboldala</2> </1> <3> <4>Io GitHub-tára</4> </3> <5> <6>@iolanguage/io az npm-en</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
+    name: 'Io',
+  },
   janetWasm: {
     desc: 'A <1>Janet</1> értelmező WebAssembly-re van fordítva, és teljes egészében a böngészőben fut. Támogatja a szabványos bemenetet és a valódi kilépési kódokat.',
     link: '<1><2>Az Janet hivatalos weboldala</2></1> <3> <4>Janet dokumentáció</4> </3> <5> <6>Tanulj meg X-et Y perc alatt, ahol X=Janet</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
@@ -278,6 +283,11 @@ const languageInfo: I18nLangInfoTranslation = {
       'Julia fordító és Julia Base WASM-en futva, a <1>julia-wasm</1> használatával, amelyet a <2>polylang.io</2> alkalmazott',
     link: '<1> <2>Julia hivatalos weboldal</2> </1> <3> <4>Julia dokumentáció</4> </3> <5> <6>Tanulj X-et Y perc alatt, ahol X=Julia</6> </5> <7> <8>Kezdő sablon betöltése</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'A Kotlin a böngészőben a valódi Kotlin-fordítóval (K2) fordul le, amely WebAssembly-modulként van felépítve. Alapértelmezés szerint JavaScriptet bocsát ki, vagy WebAssembly-t, ha a cél wasm-ra van állítva. A program az eredményoldalon fut. Semmi sem kerül elküldésre egy szervernek.',
+    link: '<1> <2>Kotlin hivatalos weboldal</2> </1> <3> <4>Kotlin dokumentáció</4> </3> <5> <6>Tanulj X-et Y perc alatt, ahol X=Kotlin</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: 'Ez CSS, csak egy kicsit több.',

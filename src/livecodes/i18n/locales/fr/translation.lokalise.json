@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Démarrage Imba"
   },
+  "templates.starter.io": {
+    "translation": "Démarrage Io"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Démarrage Janet (Wasm)"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Démarrage Knockout"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Démarrage Kotlin"
   },
   "templates.starter.lit": {
     "translation": "Démarrage Lit"

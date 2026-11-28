@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "امبا شروعاتی"
   },
+  "templates.starter.io": {
+    "translation": "Io شروعاتی"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Janet (واسم) شروعاتی"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "ناک آؤٹ شروعاتی"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Kotlin شروعاتی"
   },
   "templates.starter.lit": {
     "translation": "لٹ شروعاتی"

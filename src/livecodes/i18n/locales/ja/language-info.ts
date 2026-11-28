@@ -241,6 +241,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>公式ウェブサイト</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'プログラミング言語 <1>Io</1> の仮想マシンで、WebAssembly にコンパイルされ、完全にブラウザ内で実行されます。Io のコードは JavaScript と DOM を呼び出せます。',
+    link: '<1> <2>Io 公式サイト</2> </1> <3> <4>Io の GitHub リポジトリ</4> </3> <5> <6>npm の @iolanguage/io</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートの読み込み</10> </9>',
+    name: 'Io',
+  },
   janetWasm: {
     desc: '<1>Janet</1> インタプリタは WebAssembly にコンパイルされ、完全にブラウザ内で実行されます。標準入力と実際の終了コードをサポートします。',
     link: '<1><2>Janet 公式サイト</2></1> <3> <4>Janet ドキュメント</4> </3> <5> <6>「Y分でXを学ぶ」（X=Janet）</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートの読み込み</10> </9>',
@@ -277,6 +282,11 @@ const languageInfo: I18nLangInfoTranslation = {
       '<2>polylang.io</2>によって適応された<1>julia-wasm</1>を使用して、WASM上で動作するJuliaコンパイラとJulia Base。',
     link: '<1> <2>Julia 公式ウェブサイト</2> </1> <3> <4>Julia ドキュメント</4> </3> <5> <6>X分でYを学ぶ、X=Julia</6> </5> <7> <8>スターターテンプレートを読み込む</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'Kotlin は、WebAssembly モジュールとして構築された実際の Kotlin コンパイラ (K2) によってブラウザでコンパイルされます。デフォルトでは JavaScript を出力し、ターゲットが wasm に設定されている場合は WebAssembly を出力します。プログラムは結果ページで実行されます。サーバーには何も送信されません。',
+    link: '<1> <2>Kotlin 公式ウェブサイト</2> </1> <3> <4>Kotlin ドキュメント</4> </3> <5> <6>X分でYを学ぶ、X=Kotlin</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートを読み込む</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: 'CSS に少し機能を追加したもの。',

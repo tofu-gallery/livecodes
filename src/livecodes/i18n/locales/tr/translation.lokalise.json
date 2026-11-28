@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Imba Başlangıç"
   },
+  "templates.starter.io": {
+    "translation": "Io Başlangıç"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Janet (Wasm) Başlangıç"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Knockout Başlangıç"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Kotlin Başlangıç"
   },
   "templates.starter.lit": {
     "translation": "Lit Başlangıç"

@@ -432,6 +432,15 @@
   "imba.name": {
     "translation": "Imba"
   },
+  "io.desc": {
+    "translation": "プログラミング言語 <tag-1>Io</tag-1> の仮想マシンで、WebAssembly にコンパイルされ、完全にブラウザ内で実行されます。Io のコードは JavaScript と DOM を呼び出せます。"
+  },
+  "io.link": {
+    "translation": "<tag-1> <tag-2>Io 公式サイト</tag-2> </tag-1> <tag-3> <tag-4>Io の GitHub リポジトリ</tag-4> </tag-3> <tag-5> <tag-6>npm の @iolanguage/io</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes ドキュメント</tag-8> </tag-7> <tag-9> <tag-10>スターターテンプレートの読み込み</tag-10> </tag-9>"
+  },
+  "io.name": {
+    "translation": "Io"
+  },
   "janetWasm.desc": {
     "translation": "<tag-1>Janet</tag-1> インタプリタは WebAssembly にコンパイルされ、完全にブラウザ内で実行されます。標準入力と実際の終了コードをサポートします。"
   },
@@ -497,6 +506,15 @@
   },
   "julia.name": {
     "translation": "Julia"
+  },
+  "kotlin.desc": {
+    "translation": "Kotlin は、WebAssembly モジュールとして構築された実際の Kotlin コンパイラ (K2) によってブラウザでコンパイルされます。デフォルトでは JavaScript を出力し、ターゲットが wasm に設定されている場合は WebAssembly を出力します。プログラムは結果ページで実行されます。サーバーには何も送信されません。"
+  },
+  "kotlin.link": {
+    "translation": "<tag-1> <tag-2>Kotlin 公式ウェブサイト</tag-2> </tag-1> <tag-3> <tag-4>Kotlin ドキュメント</tag-4> </tag-3> <tag-5> <tag-6>X分でYを学ぶ、X=Kotlin</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes ドキュメント</tag-8> </tag-7> <tag-9> <tag-10>スターターテンプレートを読み込む</tag-10> </tag-9>"
+  },
+  "kotlin.name": {
+    "translation": "Kotlin"
   },
   "less.desc": {
     "translation": "CSS に少し機能を追加したもの。"

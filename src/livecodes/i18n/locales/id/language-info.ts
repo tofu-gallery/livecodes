@@ -242,6 +242,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>Situs web resmi</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'Mesin virtual bahasa pemrograman <1>Io</1>, dikompilasi ke WebAssembly dan berjalan sepenuhnya di dalam browser. Kode Io dapat memanggil JavaScript dan DOM.',
+    link: '<1> <2>Situs web resmi Io</2> </1> <3> <4>Repositori Io di GitHub</4> </3> <5> <6>@iolanguage/io di npm</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
+    name: 'Io',
+  },
   janetWasm: {
     desc: 'Interpreter <1>Janet</1> dikompilasi ke WebAssembly dan dijalankan sepenuhnya di dalam browser. Ini mendukung input standar dan kode keluar nyata.',
     link: '<1><2>Situs web resmi Janet</2></1> <3> <4>Dokumentasi Janet</4> </3> <5> <6>Belajar X dalam Y menit, di mana X = Janet</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
@@ -278,6 +283,11 @@ const languageInfo: I18nLangInfoTranslation = {
       'Kompiler Julia dan Julia Base berjalan di WASM, menggunakan <1>julia-wasm</1> yang diadaptasi oleh <2>polylang.io</2>',
     link: '<1> <2>Situs web resmi Julia</2> </1> <3> <4>Dokumentasi Julia</4> </3> <5> <6>Pelajari X dalam Y menit, dengan X=Julia</6> </5> <7> <8>Muat template pemula</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'Kotlin dikompilasi di browser oleh kompiler Kotlin asli (K2), yang dibangun sebagai modul WebAssembly. Secara default menghasilkan JavaScript, atau WebAssembly saat target diatur ke wasm. Program berjalan di halaman hasil. Tidak ada yang dikirim ke server.',
+    link: '<1> <2>Situs web resmi Kotlin</2> </1> <3> <4>Dokumentasi Kotlin</4> </3> <5> <6>Pelajari X dalam Y menit, dengan X=Kotlin</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat template pemula</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: 'Ini CSS, dengan sedikit lebih banyak.',

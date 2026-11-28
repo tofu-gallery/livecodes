@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Imba 启动模板"
   },
+  "templates.starter.io": {
+    "translation": "Io 启动模板"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Janet（Wasm）启动模板"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Knockout 启动模板"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Kotlin 启动模板"
   },
   "templates.starter.lit": {
     "translation": "Lit 启动模板"

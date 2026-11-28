@@ -42,6 +42,7 @@ import { goWasmStarter } from './go-wasm-starter';
 import { haskellStarter } from './haskell-starter';
 import { haskellWasmStarter } from './haskell-wasm-starter';
 import { imbaStarter } from './imba-starter';
+import { ioStarter } from './io-starter';
 import { janetWasmStarter } from './janet-wasm-starter';
 import { javaStarter } from './java-starter';
 import { javascriptStarter } from './javascript-starter';
@@ -50,6 +51,7 @@ import { jestStarter } from './jest-starter';
 import { jqueryStarter } from './jquery-starter';
 import { juliaStarter } from './julia-starter';
 import { knockoutStarter } from './knockout-starter';
+import { kotlinStarter } from './kotlin-starter';
 import { litStarter } from './lit-starter';
 import { livescriptStarter } from './livescript-starter';
 import { luaStarter } from './lua-starter';
@@ -146,6 +148,7 @@ export const starterTemplates = [
   crystalWasmStarter,
   odinWasmStarter,
   janetWasmStarter,
+  ioStarter,
   pythonStarter,
   pythonWasmStarter,
   rStarter,
@@ -189,6 +192,7 @@ export const starterTemplates = [
   tealStarter,
   fennelStarter,
   juliaStarter,
+  kotlinStarter,
   tclStarter,
   adaWasmStarter,
   pascalStarter,

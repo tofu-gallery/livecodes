@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Imba kezdő"
   },
+  "templates.starter.io": {
+    "translation": "Io kezdő"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Janet (Wasm) kezdő"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Knockout kezdő"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Kotlin kezdő"
   },
   "templates.starter.lit": {
     "translation": "Lit kezdő"

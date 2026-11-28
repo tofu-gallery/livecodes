@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Imba-starter"
   },
+  "templates.starter.io": {
+    "translation": "Io-starter"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Janet (Wasm)-starter"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Knockout-starter"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Kotlin-starter"
   },
   "templates.starter.lit": {
     "translation": "Lit-starter"

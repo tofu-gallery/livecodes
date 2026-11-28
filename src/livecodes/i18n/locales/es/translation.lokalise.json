@@ -2037,6 +2037,9 @@
   "templates.starter.imba": {
     "translation": "Inicio Imba"
   },
+  "templates.starter.io": {
+    "translation": "Inicio Io"
+  },
   "templates.starter.janet-wasm": {
     "translation": "Inicio Janet (Wasm)"
   },
@@ -2060,6 +2063,9 @@
   },
   "templates.starter.knockout": {
     "translation": "Inicio Knockout"
+  },
+  "templates.starter.kotlin": {
+    "translation": "Inicio Kotlin"
   },
   "templates.starter.lit": {
     "translation": "Inicio Lit"

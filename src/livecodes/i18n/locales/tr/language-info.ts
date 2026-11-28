@@ -242,6 +242,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1><2>Resmi web sitesi</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: "<1>Io</1> programlama dilinin WebAssembly'ye derlenen ve tamamen tarayıcıda çalışan sanal makinesi. Io kodu JavaScript ve DOM'u çağırabilir.",
+    link: "<1> <2>Io resmi web sitesi</2> </1> <3> <4>Io GitHub deposu</4> </3> <5> <6>npm'de @iolanguage/io</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>",
+    name: 'Io',
+  },
   janetWasm: {
     desc: "<1>Janet</1> yorumlayıcısı WebAssembly'ye derlenir ve tamamen tarayıcı içinde çalışır. Standart girişi ve gerçek çıkış kodlarını destekler.",
     link: "<1><2>Janet resmi web sitesi</2></1> <3> <4>Janet belgeleri</4> </3> <5> <6>Y dakikada X'i öğrenin, burada X=Janet</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>",
@@ -278,6 +283,11 @@ const languageInfo: I18nLangInfoTranslation = {
       'WASM üzerinde çalışan Julia derleyicisi ve Julia Base, <2>polylang.io</2> tarafından uyarlanmış <1>julia-wasm</1> kullanılarak.',
     link: '<1> <2>Julia resmi web sitesi</2> </1> <3> <4>Julia dokümantasyonu</4> </3> <5> <6>Y Dakikada X Öğrenin, X=Julia</6> </5> <7> <8>Başlangıç şablonunu yükle</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'Kotlin, tarayıcıda WebAssembly modülü olarak oluşturulmuş gerçek Kotlin derleyicisi (K2) tarafından derlenir. Varsayılan olarak JavaScript veya hedef wasm olarak ayarlandığında WebAssembly üretir. Program sonuç sayfasında çalışır. Sunucuya hiçbir şey gönderilmez.',
+    link: '<1> <2>Kotlin resmi web sitesi</2> </1> <3> <4>Kotlin dokümantasyonu</4> </3> <5> <6>Y Dakikada X Öğrenin, X=Kotlin</6> </5> <7> <8>LiveCodes dokümantasyonu</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: 'Bu CSS, sadece biraz daha fazlasıyla.',

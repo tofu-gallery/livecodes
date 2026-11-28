@@ -258,6 +258,11 @@ const languageInfo = {
     link: '<1><2>Official website</2></1>',
     name: 'Imba',
   },
+  io: {
+    desc: 'The <1>Io</1> programming language VM, compiled to WebAssembly and running entirely in the browser. Io code can call JavaScript and the DOM.',
+    link: '<1> <2>Io official website</2> </1> <3> <4>Io GitHub repo</4> </3> <5> <6>@iolanguage/io on npm</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'Io',
+  },
   janetWasm: {
     desc: 'The <1>Janet</1> interpreter compiled to WebAssembly, running entirely in the browser. It supports standard input and real exit codes.',
     link: '<1> <2>Janet official website</2> </1> <3> <4>Janet documentation</4> </3> <5> <6>Learn X in Y minutes, where X=Janet</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
@@ -294,6 +299,11 @@ const languageInfo = {
       'Julia compiler and Julia Base running on WASM, using <1>julia-wasm</1> adapted by <2>polylang.io</2>',
     link: '<1> <2>Julia official website</2> </1> <3> <4>Julia documentation</4> </3> <5> <6>Learn X in Y minutes, where X=Julia</6> </5> <7> <8>Load starter template</8> </7>',
     name: 'Julia',
+  },
+  kotlin: {
+    desc: 'Kotlin is compiled in the browser by the real Kotlin compiler (K2), built as a WebAssembly module. It emits JavaScript by default, or WebAssembly when the target is set to wasm. The program runs in the result page. Nothing is sent to a server.',
+    link: '<1> <2>Kotlin official website</2> </1> <3> <4>Kotlin documentation</4> </3> <5> <6>Learn X in Y minutes, where X=Kotlin</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'Kotlin',
   },
   less: {
     desc: "It's CSS, with just a little more.",
