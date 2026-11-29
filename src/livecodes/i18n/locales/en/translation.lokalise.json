@@ -2760,6 +2760,10 @@
     "notes": "",
     "translation": "Kotlin Starter"
   },
+  "templates.starter.latex": {
+    "notes": "",
+    "translation": "LaTeX Starter"
+  },
   "templates.starter.lit": {
     "notes": "",
     "translation": "Lit Starter"
@@ -2904,6 +2908,10 @@
     "notes": "",
     "translation": "Scheme Starter"
   },
+  "templates.starter.self": {
+    "notes": "",
+    "translation": "Self Starter"
+  },
   "templates.starter.shadcnui": {
     "notes": "",
     "translation": "shadcn/ui Starter"
@@ -2943,6 +2951,10 @@
   "templates.starter.typescript": {
     "notes": "",
     "translation": "TypeScript Starter"
+  },
+  "templates.starter.typst": {
+    "notes": "",
+    "translation": "Typst Starter"
   },
   "templates.starter.v-wasm": {
     "notes": "",

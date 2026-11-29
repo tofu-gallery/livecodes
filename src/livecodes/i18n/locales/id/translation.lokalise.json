@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Pemula Kotlin"
   },
+  "templates.starter.latex": {
+    "translation": "Pemula LaTeX"
+  },
   "templates.starter.lit": {
     "translation": "Pemula Lit"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Pemula Scheme"
   },
+  "templates.starter.self": {
+    "translation": "Pemula Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "Pemula shadcn/ui"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "Pemula TypeScript"
+  },
+  "templates.starter.typst": {
+    "translation": "Pemula Typst"
   },
   "templates.starter.v-wasm": {
     "translation": "Pemula V"

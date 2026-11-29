@@ -289,6 +289,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Situs web resmi Kotlin</2> </1> <3> <4>Dokumentasi Kotlin</4> </3> <5> <6>Pelajari X dalam Y menit, dengan X=Kotlin</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat template pemula</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'LaTeX adalah sistem penataan huruf berkualitas tinggi untuk dokumen teknis dan ilmiah. LiveCodes mengompilasi LaTeX ke HTML di browser menggunakan LaTeX.js.',
+    link: '<1> <2>Situs web resmi LaTeX</2> </1> <3> <4>Dokumentasi LaTeX</4> </3> <5> <6>Repositori GitHub LaTeX.js</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: 'Ini CSS, dengan sedikit lebih banyak.',
     link: '<1><2>Situs web resmi Less</2></1> <3> <4>Pelajari X dalam Y menit, dengan X=less</4> </3>',
@@ -524,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Situs web resmi Sass</2> </1> <3> <4>Dokumentasi Sass</4> </3> <5> <6>Sintaks SCSS</6> </5> <7> <8>Pelajari X dalam Y menit, dengan X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'Bahasa pemrograman berbasis prototipe <1>Self</1>, dijalankan di browser oleh implementasi TypeScript dari interpreter-nya. Program mencetak output ke konsol.',
+    link: '<1> <2>Situs web resmi Self</2> </1> <3> <4>Repositori Self di GitHub</4> </3> <5> <6>@live-codes/self di npm</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'Pustaka JavaScript yang deklaratif, efisien, dan fleksibel untuk membangun antarmuka pengguna.',
     link: '<1><2>Situs web resmi</2></1> <3><4>Dokumentasi</4></3> <5> <6>Dokumentasi LiveCodes</6> </5> <7> <8>Muat template pemula (TSX)</8> </7>',
@@ -597,6 +607,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'Superset JavaScript yang Diketik.',
     link: '<1> <2>Situs web resmi</2> </1> <3> <4>Dokumentasi TypeScript</4> </3> <5> <6>Pelajari X dalam Y menit, dengan X=TypeScript</6> </5> <7> <8>Muat template pemula</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst adalah sistem penataan huruf berbasis markup baru yang dirancang agar sekuat LaTeX namun jauh lebih mudah dipelajari dan digunakan.',
+    link: '<1> <2>Situs web resmi Typst</2> </1> <3> <4>Dokumentasi Typst</4> </3> <5> <6>Repositori GitHub typst.ts</6> </5> <7> <8>Dokumentasi LiveCodes</8> </7> <9> <10>Muat templat awal</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'Kompiler V yang berjalan di WebAssembly.',

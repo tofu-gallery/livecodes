@@ -289,6 +289,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Kotlin hivatalos weboldal</2> </1> <3> <4>Kotlin dokumentáció</4> </3> <5> <6>Tanulj X-et Y perc alatt, ahol X=Kotlin</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'A LaTeX kiváló minőségű szedőrendszer műszaki és tudományos dokumentumokhoz. A LiveCodes a LaTeX.js segítségével HTML-re fordítja a LaTeXet a böngészőben.',
+    link: '<1> <2>LaTeX hivatalos weboldala</2> </1> <3> <4>LaTeX dokumentáció</4> </3> <5> <6>LaTeX.js GitHub-tárhely</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Indító sablon betöltése</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: 'Ez CSS, csak egy kicsit több.',
     link: '<1><2>Less hivatalos weboldal</2></1> <3> <4>Tanulj X-et Y perc alatt, ahol X=less</4> </3>',
@@ -523,6 +528,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass hivatalos weboldal</2> </1> <3> <4>Sass dokumentáció</4> </3> <5> <6>SCSS szintaxis</6> </5> <7> <8>Tanulj X-et Y perc alatt, ahol X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'A <1>Self</1> prototípus-alapú programozási nyelv, amelyet értelmezőjének TypeScript-implementációja futtat a böngészőben. A programok a konzolra írnak.',
+    link: '<1> <2>A Self hivatalos weboldala</2> </1> <3> <4>Self GitHub-tára</4> </3> <5> <6>@live-codes/self az npm-en</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Kezdő sablon betöltése</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'Deklaratív, hatékony és rugalmas JavaScript könyvtár felhasználói felületek építéséhez.',
     link: '<1><2>Hivatalos weboldal</2></1> <3><4>Dokumentáció</4></3> <5> <6>LiveCodes dokumentáció</6> </5> <7> <8>Kezdő sablon betöltése (TSX)</8> </7>',
@@ -596,6 +606,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'A JavaScript típusos kiterjesztése.',
     link: '<1> <2>Hivatalos weboldal</2> </1> <3> <4>TypeScript dokumentáció</4> </3> <5> <6>Tanulj X-et Y perc alatt, ahol X=TypeScript</6> </5> <7> <8>Kezdő sablon betöltése</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'A Typst egy új, jelölőnyelv-alapú szedőrendszer, amelyet arra terveztek, hogy olyan erős legyen, mint a LaTeX, miközben sokkal könnyebb megtanulni és használni.',
+    link: '<1> <2>Typst hivatalos weboldala</2> </1> <3> <4>Typst dokumentáció</4> </3> <5> <6>typst.ts GitHub-tárhely</6> </5> <7> <8>LiveCodes dokumentáció</8> </7> <9> <10>Indító sablon betöltése</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'A V fordító WebAssembly-en fut.',

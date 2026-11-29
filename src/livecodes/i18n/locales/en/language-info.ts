@@ -305,6 +305,11 @@ const languageInfo = {
     link: '<1> <2>Kotlin official website</2> </1> <3> <4>Kotlin documentation</4> </3> <5> <6>Learn X in Y minutes, where X=Kotlin</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'LaTeX is a high-quality typesetting system for technical and scientific documents. LiveCodes compiles LaTeX to HTML in the browser using LaTeX.js.',
+    link: '<1> <2>LaTeX official website</2> </1> <3> <4>LaTeX documentation</4> </3> <5> <6>LaTeX.js GitHub repository</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: "It's CSS, with just a little more.",
     link: '<1><2>Less official website</2></1> <3> <4>Learn X in Y minutes, where X=less</4> </3>',
@@ -535,6 +540,11 @@ const languageInfo = {
     link: '<1> <2>Sass official website</2> </1> <3> <4>Sass documentation</4> </3> <5> <6>SCSS syntax</6> </5> <7> <8>Learn X in Y minutes, where X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'The <1>Self</1> prototype-based programming language, run in the browser by a TypeScript implementation of its interpreter. Programs print to the console.',
+    link: '<1> <2>Self official website</2> </1> <3> <4>Self GitHub repo</4> </3> <5> <6>@live-codes/self on npm</6> </5> <7> <8>LiveCodes Documentation</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'A declarative, efficient and flexible JavaScript library for building user interfaces.',
     link: '<1><2>Official website</2></1> <3><4>Documentation</4></3> <5> <6>LiveCodes Documentations</6> </5> <7> <8>Load starter template (TSX)</8> </7>',
@@ -608,6 +618,11 @@ const languageInfo = {
     desc: 'A Typed Superset of JavaScript.',
     link: '<1> <2>Official website</2> </1> <3> <4>TypeScript documentation</4> </3> <5> <6>Learn X in Y minutes, where X=TypeScript</6> </5> <7> <8>Load starter template</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst is a new markup-based typesetting system that is designed to be as powerful as LaTeX while being much easier to learn and use.',
+    link: '<1> <2>Typst official website</2> </1> <3> <4>Typst documentation</4> </3> <5> <6>typst.ts GitHub repository</6> </5> <7> <8>LiveCodes Documentations</8> </7> <9> <10>Load starter template</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'V compiler running on WebAssembly.',

@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Kotlin kezdő"
   },
+  "templates.starter.latex": {
+    "translation": "LaTeX kezdő"
+  },
   "templates.starter.lit": {
     "translation": "Lit kezdő"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme kezdő"
   },
+  "templates.starter.self": {
+    "translation": "Self kezdő"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui kezdő"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "TypeScript kezdő"
+  },
+  "templates.starter.typst": {
+    "translation": "Typst kezdő"
   },
   "templates.starter.v-wasm": {
     "translation": "V kezdő"

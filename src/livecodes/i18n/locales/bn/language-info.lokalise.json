@@ -516,6 +516,15 @@
   "kotlin.name": {
     "translation": "Kotlin"
   },
+  "latex.desc": {
+    "translation": "LaTeX হলো প্রযুক্তিগত ও বৈজ্ঞানিক নথির জন্য একটি উচ্চমানের টাইপসেটিং সিস্টেম। LiveCodes ব্রাউজারে LaTeX.js ব্যবহার করে LaTeX-কে HTML-এ কম্পাইল করে।"
+  },
+  "latex.link": {
+    "translation": "<tag-1> <tag-2>LaTeX অফিসিয়াল ওয়েবসাইট</tag-2> </tag-1> <tag-3> <tag-4>LaTeX ডকুমেন্টেশন</tag-4> </tag-3> <tag-5> <tag-6>GitHub-এ LaTeX.js রিপোজিটরি</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes ডকুমেন্টেশন</tag-8> </tag-7> <tag-9> <tag-10>স্টার্টার টেমপ্লেট লোড করুন</tag-10> </tag-9>"
+  },
+  "latex.name": {
+    "translation": "LaTeX"
+  },
   "less.desc": {
     "translation": "এটি CSS, কিছুটা বেশি সহ।"
   },
@@ -927,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "<tag-1>Self</tag-1> প্রোটোটাইপ-ভিত্তিক প্রোগ্রামিং ভাষা, যা এর ইন্টারপ্রেটারের একটি TypeScript বাস্তবায়ন দ্বারা ব্রাউজারে চালিত হয়। প্রোগ্রামগুলি কনসোলে আউটপুট প্রিন্ট করে।"
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Self অফিসিয়াল ওয়েবসাইট</tag-2> </tag-1> <tag-3> <tag-4>GitHub-এ Self রিপো</tag-4> </tag-3> <tag-5> <tag-6>npm-এ @live-codes/self</tag-6> </tag-5> <tag-7> <tag-8>লাইভকোড ডকুমেন্টেশন</tag-8> </tag-7> <tag-9> <tag-10>স্টার্টার টেমপ্লেট লোড করুন</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "ব্যবহারকারী ইন্টারফেস তৈরির জন্য একটি ঘোষণামূলক, দক্ষ এবং নমনীয় JavaScript লাইব্রেরি।"
   },
@@ -1058,6 +1076,15 @@
   },
   "typescript.name": {
     "translation": "TypeScript"
+  },
+  "typst.desc": {
+    "translation": "Typst হলো মার্কআপ-ভিত্তিক একটি নতুন টাইপসেটিং সিস্টেম, যা LaTeX-এর মতো শক্তিশালী হওয়ার পাশাপাশি শেখা ও ব্যবহারে অনেক সহজ।"
+  },
+  "typst.link": {
+    "translation": "<tag-1> <tag-2>Typst অফিসিয়াল ওয়েবসাইট</tag-2> </tag-1> <tag-3> <tag-4>Typst ডকুমেন্টেশন</tag-4> </tag-3> <tag-5> <tag-6>GitHub-এ typst.ts রিপোজিটরি</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes ডকুমেন্টেশন</tag-8> </tag-7> <tag-9> <tag-10>স্টার্টার টেমপ্লেট লোড করুন</tag-10> </tag-9>"
+  },
+  "typst.name": {
+    "translation": "Typst"
   },
   "v-wasm.desc": {
     "translation": "V কম্পাইলার ওয়েবঅ্যাসেম্বলিতে চলছে।"

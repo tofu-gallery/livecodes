@@ -150,6 +150,8 @@ Keystone: [GPL-2.0 license](https://github.com/keystone-engine/keystone/blob/mas
 
 konnors-ninja-keys: [MIT License](https://github.com/KonnorRogers/konnors-ninja-keys/blob/6dde465ab2c64329c4284a1f95d9d7501acdb86a/LICENSE)
 
+LaTeX.js: [MIT License](https://github.com/michael-brade/LaTeX.js/blob/master/LICENSE) (bundles KaTeX: [MIT License](https://github.com/KaTeX/KaTeX/blob/main/LICENSE))
+
 Less: [Apache License 2.0](https://github.com/less/less.js/blob/870f9b2d8136bfbcdc9e1293bb0def51b54f9276/LICENSE)
 
 Lightning CSS: [Mozilla Public License 2.0](https://github.com/parcel-bundler/lightningcss/blob/3c9db12b684f34ea015a287f2a23b728ee5ade85/LICENSE)
@@ -340,6 +342,8 @@ Twig.js: [BSD 2-Clause License](https://github.com/twigjs/twig.js/blob/59d991d35
 
 TypeScript: [Apache License 2.0](https://github.com/microsoft/TypeScript/blob/8523ca4fa392b5b3d7ff28058503a12ef8569c7f/LICENSE.txt)
 
+Typst: [Apache License 2.0](https://github.com/typst/typst/blob/2a5eb389b0365ab8b08dd7bf9cb9f621cf835fa5/LICENSE)
+
 Unicorn: [GPL-2.0 license](https://github.com/unicorn-engine/unicorn/blob/master/COPYING) (executes the x86-64 machine code for Assembly (Wasm). Loaded at run time from its own package, not bundled by LiveCodes)
 
 Uniter: [MIT License](https://github.com/asmblah/uniter/blob/304fa1108393f4238fa4fb09c5cfad30a7690493/MIT-LICENSE.txt)
@@ -401,6 +405,8 @@ AtomVM: [Apache License 2.0](https://github.com/atomvm/AtomVM/blob/main/LICENSE)
 Janet (Wasm): [MIT License](https://github.com/janet-lang/janet/blob/master/LICENSE) (the Janet interpreter, compiled to WebAssembly by @live-codes/janet-wasm)
 
 @iolanguage/io: [BSD 3-Clause License](https://github.com/IoLanguage/io/blob/d2a5fb6b189e990424d179ac6b62f3bcdd13c868/LICENSE.txt)
+
+@live-codes/self: [MIT License](https://github.com/live-codes/browser-self/blob/6c23dc6a0be4e238ba0db0c51ea7ed8fa8da661e/ts-port/LICENSE)
 
 LLVM / LLD (Wasm): [Apache License 2.0 with LLVM-exception](https://github.com/llvm/llvm-project/blob/main/LICENSE.TXT)
 

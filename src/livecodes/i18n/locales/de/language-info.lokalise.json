@@ -516,6 +516,15 @@
   "kotlin.name": {
     "translation": "Kotlin"
   },
+  "latex.desc": {
+    "translation": "LaTeX ist ein hochwertiges Satzsystem für technische und wissenschaftliche Dokumente. LiveCodes kompiliert LaTeX mit LaTeX.js im Browser zu HTML."
+  },
+  "latex.link": {
+    "translation": "<tag-1> <tag-2>Offizielle LaTeX-Website</tag-2> </tag-1> <tag-3> <tag-4>LaTeX-Dokumentation</tag-4> </tag-3> <tag-5> <tag-6>LaTeX.js GitHub-Repository</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes-Dokumentation</tag-8> </tag-7> <tag-9> <tag-10>Starter-Vorlage laden</tag-10> </tag-9>"
+  },
+  "latex.name": {
+    "translation": "LaTeX"
+  },
   "less.desc": {
     "translation": "Es ist CSS, mit ein bisschen mehr."
   },
@@ -927,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "Die <tag-1>Self</tag-1>-Programmiersprache auf Prototypenbasis, im Browser ausgeführt durch eine TypeScript-Implementierung ihres Interpreters. Programme geben ihre Ausgabe auf der Konsole aus."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>Offizielle Self-Website</tag-2> </tag-1> <tag-3> <tag-4>Self-GitHub-Repository</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self auf npm</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes-Dokumentation</tag-8> </tag-7> <tag-9> <tag-10>Startervorlage laden</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Eine deklarative, effiziente und flexible JavaScript-Bibliothek zum Erstellen von Benutzeroberflächen."
   },
@@ -1058,6 +1076,15 @@
   },
   "typescript.name": {
     "translation": "TypeScript"
+  },
+  "typst.desc": {
+    "translation": "Typst ist ein neues markupbasiertes Satzsystem, das so leistungsfähig wie LaTeX sein soll und dabei viel einfacher zu erlernen und zu verwenden ist."
+  },
+  "typst.link": {
+    "translation": "<tag-1> <tag-2>Offizielle Typst-Website</tag-2> </tag-1> <tag-3> <tag-4>Typst-Dokumentation</tag-4> </tag-3> <tag-5> <tag-6>typst.ts GitHub-Repository</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes-Dokumentation</tag-8> </tag-7> <tag-9> <tag-10>Starter-Vorlage laden</tag-10> </tag-9>"
+  },
+  "typst.name": {
+    "translation": "Typst"
   },
   "v-wasm.desc": {
     "translation": "V-Compiler, der auf WebAssembly läuft."

@@ -44,6 +44,11 @@ export type Language =
   | 'asciidoc'
   | 'adoc'
   | 'asc'
+  | 'typst'
+  | 'typ'
+  | 'latex'
+  | 'tex'
+  | 'ltx'
   | 'mustache'
   | 'handlebars'
   | 'hbs'
@@ -356,6 +361,7 @@ export type Language =
   | 'wasm.janet'
   | 'io'
   | 'iolang'
+  | 'self'
   | 'tcl'
   | 'wat'
   | 'wast'
@@ -537,6 +543,7 @@ export type TemplateName =
   | 'nim-wasm'
   | 'janet-wasm'
   | 'io'
+  | 'self'
   | 'python'
   | 'python-wasm'
   | 'r'
@@ -599,7 +606,9 @@ export type TemplateName =
   | 'blockly'
   | 'diagrams'
   | 'dart'
-  | 'flutter';
+  | 'flutter'
+  | 'typst'
+  | 'latex';
 
 /**
  * Tools in the tools pane.

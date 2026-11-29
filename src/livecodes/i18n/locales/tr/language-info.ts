@@ -289,6 +289,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Kotlin resmi web sitesi</2> </1> <3> <4>Kotlin dokümantasyonu</4> </3> <5> <6>Y Dakikada X Öğrenin, X=Kotlin</6> </5> <7> <8>LiveCodes dokümantasyonu</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: "LaTeX, teknik ve bilimsel belgeler için yüksek kaliteli bir dizgi sistemidir. LiveCodes, LaTeX.js kullanarak LaTeX'i tarayıcıda HTML'e derler.",
+    link: '<1> <2>LaTeX resmi web sitesi</2> </1> <3> <4>LaTeX belgeleri</4> </3> <5> <6>LaTeX.js GitHub deposu</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: 'Bu CSS, sadece biraz daha fazlasıyla.',
     link: '<1><2>Less resmi web sitesi</2></1> <3> <4>Y Dakikada X Öğrenin, X=less</4> </3>',
@@ -524,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass resmi web sitesi</2> </1> <3> <4>Sass dokümantasyonu</4> </3> <5> <6>SCSS sözdizimi</6> </5> <7> <8>Y Dakikada X Öğrenin, X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: '<1>Self</1> prototip tabanlı programlama dili, yorumlayıcısının bir TypeScript uygulaması tarafından tarayıcıda çalıştırılır. Programlar çıktılarını konsola yazdırır.',
+    link: "<1> <2>Self resmi web sitesi</2> </1> <3> <4>Self GitHub deposu</4> </3> <5> <6>npm'de @live-codes/self</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>",
+    name: 'Self',
+  },
   solid: {
     desc: 'Kullanıcı arayüzleri oluşturmak için bildirimsel, verimli ve esnek bir JavaScript kütüphanesi.',
     link: '<1><2>Resmi web sitesi</2></1> <3><4>Dokümantasyon</4></3> <5> <6>LiveCodes Dokümantasyonu</6> </5> <7> <8>Başlangıç şablonunu yükle (TSX)</8> </7>',
@@ -597,6 +607,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: "JavaScript'in Tipli bir Üst Kümesi.",
     link: '<1> <2>Resmi web sitesi</2> </1> <3> <4>TypeScript dokümantasyonu</4> </3> <5> <6>Y Dakikada X Öğrenin, X=TypeScript</6> </5> <7> <8>Başlangıç şablonunu yükle</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst, LaTeX kadar güçlü olacak şekilde tasarlanmış, ancak öğrenmesi ve kullanması çok daha kolay olan, işaretlemeye dayalı yeni bir dizgi sistemidir.',
+    link: '<1> <2>Typst resmi web sitesi</2> </1> <3> <4>Typst belgeleri</4> </3> <5> <6>typst.ts GitHub deposu</6> </5> <7> <8>LiveCodes Belgeleri</8> </7> <9> <10>Başlangıç şablonunu yükle</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'WebAssembly üzerinde çalışan V derleyicisi.',

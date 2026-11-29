@@ -516,6 +516,15 @@
   "kotlin.name": {
     "translation": "Kotlin"
   },
+  "latex.desc": {
+    "translation": "A LaTeX kiváló minőségű szedőrendszer műszaki és tudományos dokumentumokhoz. A LiveCodes a LaTeX.js segítségével HTML-re fordítja a LaTeXet a böngészőben."
+  },
+  "latex.link": {
+    "translation": "<tag-1> <tag-2>LaTeX hivatalos weboldala</tag-2> </tag-1> <tag-3> <tag-4>LaTeX dokumentáció</tag-4> </tag-3> <tag-5> <tag-6>LaTeX.js GitHub-tárhely</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes dokumentáció</tag-8> </tag-7> <tag-9> <tag-10>Indító sablon betöltése</tag-10> </tag-9>"
+  },
+  "latex.name": {
+    "translation": "LaTeX"
+  },
   "less.desc": {
     "translation": "Ez CSS, csak egy kicsit több."
   },
@@ -927,6 +936,15 @@
   "scss.name": {
     "translation": "SCSS"
   },
+  "self.desc": {
+    "translation": "A <tag-1>Self</tag-1> prototípus-alapú programozási nyelv, amelyet értelmezőjének TypeScript-implementációja futtat a böngészőben. A programok a konzolra írnak."
+  },
+  "self.link": {
+    "translation": "<tag-1> <tag-2>A Self hivatalos weboldala</tag-2> </tag-1> <tag-3> <tag-4>Self GitHub-tára</tag-4> </tag-3> <tag-5> <tag-6>@live-codes/self az npm-en</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes dokumentáció</tag-8> </tag-7> <tag-9> <tag-10>Kezdő sablon betöltése</tag-10> </tag-9>"
+  },
+  "self.name": {
+    "translation": "Self"
+  },
   "solid.desc": {
     "translation": "Deklaratív, hatékony és rugalmas JavaScript könyvtár felhasználói felületek építéséhez."
   },
@@ -1058,6 +1076,15 @@
   },
   "typescript.name": {
     "translation": "TypeScript"
+  },
+  "typst.desc": {
+    "translation": "A Typst egy új, jelölőnyelv-alapú szedőrendszer, amelyet arra terveztek, hogy olyan erős legyen, mint a LaTeX, miközben sokkal könnyebb megtanulni és használni."
+  },
+  "typst.link": {
+    "translation": "<tag-1> <tag-2>Typst hivatalos weboldala</tag-2> </tag-1> <tag-3> <tag-4>Typst dokumentáció</tag-4> </tag-3> <tag-5> <tag-6>typst.ts GitHub-tárhely</tag-6> </tag-5> <tag-7> <tag-8>LiveCodes dokumentáció</tag-8> </tag-7> <tag-9> <tag-10>Indító sablon betöltése</tag-10> </tag-9>"
+  },
+  "typst.name": {
+    "translation": "Typst"
   },
   "v-wasm.desc": {
     "translation": "A V fordító WebAssembly-en fut."

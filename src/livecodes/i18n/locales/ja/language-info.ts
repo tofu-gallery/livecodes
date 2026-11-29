@@ -288,6 +288,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Kotlin 公式ウェブサイト</2> </1> <3> <4>Kotlin ドキュメント</4> </3> <5> <6>X分でYを学ぶ、X=Kotlin</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートを読み込む</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'LaTeXは技術文書や科学文書のための高品質な組版システムです。LiveCodesはLaTeX.jsを使用して、ブラウザ内でLaTeXをHTMLにコンパイルします。',
+    link: '<1> <2>LaTeX公式ウェブサイト</2> </1> <3> <4>LaTeXドキュメント</4> </3> <5> <6>LaTeX.js GitHubリポジトリ</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートを読み込む</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: 'CSS に少し機能を追加したもの。',
     link: '<1><2>Less 公式ウェブサイト</2></1> <3> <4>X分でYを学ぶ、X=less</4> </3>',
@@ -524,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass公式ウェブサイト</2> </1> <3> <4>Sassドキュメント</4> </3> <5> <6>SCSS構文</6> </5> <7> <8>X分でわかるSass（X in Y minutes）</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'プロトタイプベースのプログラミング言語 <1>Self</1> です。そのインタープリターの TypeScript 実装によってブラウザ内で実行されます。プログラムはコンソールに出力します。',
+    link: '<1> <2>Self 公式サイト</2> </1> <3> <4>Self の GitHub リポジトリ</4> </3> <5> <6>npm の @live-codes/self</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートの読み込み</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'ユーザーインターフェースを構築するための宣言的、効率的、柔軟なJavaScriptライブラリ。',
     link: '<1><2>公式ウェブサイト</2></1> <3><4>ドキュメント</4></3> <5> <6>LiveCodesドキュメント</6> </5> <7> <8>スターターテンプレートを読み込む（TSX）</8> </7>',
@@ -597,6 +607,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'JavaScript の型付きスーパーセット。',
     link: '<1> <2>公式ウェブサイト</2> </1> <3> <4>TypeScript ドキュメント</4> </3> <5> <6>X分でYを学ぶ、X=TypeScript</6> </5> <7> <8>スターターテンプレートを読み込む</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typstはマークアップベースの新しい組版システムで、LaTeXと同等の強力さを持ちながら、より簡単に学んで使えるように設計されています。',
+    link: '<1> <2>Typst公式ウェブサイト</2> </1> <3> <4>Typstドキュメント</4> </3> <5> <6>typst.ts GitHubリポジトリ</6> </5> <7> <8>LiveCodes ドキュメント</8> </7> <9> <10>スターターテンプレートを読み込む</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'WebAssembly上で動作するVコンパイラ。',

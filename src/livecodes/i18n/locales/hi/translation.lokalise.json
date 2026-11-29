@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Kotlin स्टार्टर"
   },
+  "templates.starter.latex": {
+    "translation": "LaTeX स्टार्टर"
+  },
   "templates.starter.lit": {
     "translation": "Lit स्टार्टर"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme स्टार्टर"
   },
+  "templates.starter.self": {
+    "translation": "Self स्टार्टर"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui स्टार्टर"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "TypeScript स्टार्टर"
+  },
+  "templates.starter.typst": {
+    "translation": "Typst स्टार्टर"
   },
   "templates.starter.v-wasm": {
     "translation": "V स्टार्टर"

@@ -42,6 +42,7 @@ const templates = [
   { name: 'nim-wasm', title: 'Nim (Wasm) Starter', thumbnail: 'nim.svg' },
   { name: 'janet-wasm', title: 'Janet (Wasm) Starter', thumbnail: 'janet.png' },
   { name: 'io', title: 'Io Starter', thumbnail: 'io.svg' },
+  { name: 'self', title: 'Self Starter', thumbnail: 'self.svg' },
   { name: 'python', title: 'Python Starter', thumbnail: 'python.svg' },
   { name: 'python-wasm', title: 'Python (Wasm) Starter', thumbnail: 'python.svg' },
   { name: 'r', title: 'R Starter', thumbnail: 'r.svg' },
@@ -104,6 +105,8 @@ const templates = [
   { name: 'diagrams', title: 'Diagrams Starter', thumbnail: 'diagrams.svg' },
   { name: 'dart', title: 'Dart Starter', thumbnail: 'dart.svg' },
   { name: 'flutter', title: 'Flutter Starter', thumbnail: 'flutter.svg' },
+  { name: 'latex', title: 'LaTeX Starter', thumbnail: 'latex.svg' },
+  { name: 'typst', title: 'Typst Starter', thumbnail: 'typst.svg' },
 ];
 
 export default function TemplateList() {

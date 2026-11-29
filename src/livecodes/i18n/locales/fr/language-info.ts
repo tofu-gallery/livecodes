@@ -289,6 +289,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Site officiel de Kotlin</2> </1> <3> <4>Documentation de Kotlin</4> </3> <5> <6>Apprenez X en Y minutes, où X=Kotlin</6> </5> <7> <8>Documentation de LiveCodes</8> </7> <9> <10>Charger le modèle de démarrage</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: "LaTeX est un système de composition typographique de haute qualité pour les documents techniques et scientifiques. LiveCodes compile LaTeX en HTML dans le navigateur à l'aide de LaTeX.js.",
+    link: '<1> <2>Site officiel de LaTeX</2> </1> <3> <4>Documentation LaTeX</4> </3> <5> <6>Dépôt GitHub LaTeX.js</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: "C'est du CSS, avec juste un peu plus.",
     link: '<1><2>Site officiel de Less</2></1> <3> <4>Apprenez X en Y minutes, où X=less</4> </3>',
@@ -524,6 +529,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Site officiel de Sass</2> </1> <3> <4>Documentation Sass</4> </3> <5> <6>Syntaxe SCSS</6> </5> <7> <8>Apprenez X en Y minutes, où X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: 'Le langage de programmation à prototypes <1>Self</1>, exécuté dans le navigateur par une implémentation TypeScript de son interpréteur. Les programmes affichent leur sortie dans la console.',
+    link: '<1> <2>Site officiel de Self</2> </1> <3> <4>Dépôt GitHub de Self</4> </3> <5> <6>@live-codes/self sur npm</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: "Une bibliothèque JavaScript déclarative, efficace et flexible pour la construction d'interfaces utilisateur.",
     link: '<1><2>Site officiel</2></1> <3><4>Documentation</4></3> <5> <6>Documentation LiveCodes</6> </5> <7> <8>Charger le modèle de démarrage (TSX)</8> </7>',
@@ -597,6 +607,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'Un sur-ensemble typé de JavaScript.',
     link: '<1> <2>Site officiel</2> </1> <3> <4>Documentation TypeScript</4> </3> <5> <6>Apprenez X en Y minutes, où X=TypeScript</6> </5> <7> <8>Charger le modèle de démarrage</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst est un nouveau système de composition typographique basé sur le balisage, conçu pour être aussi puissant que LaTeX tout en étant bien plus facile à apprendre et à utiliser.',
+    link: '<1> <2>Site officiel de Typst</2> </1> <3> <4>Documentation de Typst</4> </3> <5> <6>Dépôt GitHub typst.ts</6> </5> <7> <8>Documentation LiveCodes</8> </7> <9> <10>Charger un modèle de démarrage</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'Compilateur V fonctionnant sur WebAssembly.',

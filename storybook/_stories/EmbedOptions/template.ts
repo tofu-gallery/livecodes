@@ -44,6 +44,7 @@ const storyDef: StoryDef = {
   NimWasm: { props: { template: 'nim-wasm' } },
   JanetWasm: { props: { template: 'janet-wasm' } },
   Io: { props: { template: 'io' } },
+  Self: { props: { template: 'self' } },
   Python: { props: { template: 'python' } },
   PythonWasm: { props: { template: 'python-wasm' } },
   R: { props: { template: 'r' } },
@@ -108,6 +109,8 @@ const storyDef: StoryDef = {
   Diagrams: { props: { template: 'diagrams' } },
   Dart: { props: { template: 'dart' } },
   Flutter: { props: { template: 'flutter' } },
+  LaTeX: { props: { template: 'latex' } },
+  Typst: { props: { template: 'typst' } },
 };
 
 export default storyDef;

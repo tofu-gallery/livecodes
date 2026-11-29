@@ -56,6 +56,7 @@ import { jinja } from './jinja';
 import { jsx, tsx } from './jsx';
 import { julia } from './julia';
 import { kotlin } from './kotlin';
+import { latex } from './latex';
 import { less } from './less';
 import { liquid } from './liquid';
 import { livescript } from './livescript';
@@ -94,6 +95,7 @@ import { rustWasm } from './rust-wasm';
 import { scalaWasm } from './scala-wasm';
 import { scheme } from './scheme';
 import { sass, scss } from './scss';
+import { self } from './self';
 import { solid, solidTsx } from './solid';
 import { sql } from './sql';
 import { stencil } from './stencil';
@@ -106,6 +108,7 @@ import { tcl } from './tcl';
 import { teal } from './teal';
 import { twig } from './twig';
 import { typescript } from './typescript';
+import { typst } from './typst';
 import { vWasm } from './v-wasm';
 import { vbWasm } from './vb-wasm';
 import { vento } from './vento';
@@ -121,6 +124,8 @@ export const languages: LanguageSpecs[] = [
   astro,
   pug,
   asciidoc,
+  latex,
+  typst,
   haml,
   mustache,
   handlebars,
@@ -180,6 +185,7 @@ export const languages: LanguageSpecs[] = [
   odinWasm,
   janetWasm,
   io,
+  self,
   python,
   pythonWasm,
   r,

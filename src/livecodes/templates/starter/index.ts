@@ -52,6 +52,7 @@ import { jqueryStarter } from './jquery-starter';
 import { juliaStarter } from './julia-starter';
 import { knockoutStarter } from './knockout-starter';
 import { kotlinStarter } from './kotlin-starter';
+import { latexStarter } from './latex-starter';
 import { litStarter } from './lit-starter';
 import { livescriptStarter } from './livescript-starter';
 import { luaStarter } from './lua-starter';
@@ -86,6 +87,7 @@ import { rubyWasmStarter } from './ruby-wasm-starter';
 import { rustWasmStarter } from './rust-wasm-starter';
 import { scalaStarter } from './scala-starter';
 import { schemeStarter } from './scheme-starter';
+import { selfStarter } from './self-starter';
 import { shadcnuiStarter } from './shadcn-ui-starter';
 import { solidStarter } from './solid-starter';
 import { sqlStarter } from './sql-starter';
@@ -96,6 +98,7 @@ import { tailwindcssStarter } from './tailwindcss-starter';
 import { tclStarter } from './tcl-starter';
 import { tealStarter } from './teal-starter';
 import { typescriptStarter } from './typescript-starter';
+import { typstStarter } from './typst-starter';
 import { vWasmStarter } from './v-wasm-starter';
 import { vbWasmStarter } from './vb-wasm-starter';
 import { vueSfcStarter } from './vue-sfc-starter';
@@ -149,6 +152,7 @@ export const starterTemplates = [
   odinWasmStarter,
   janetWasmStarter,
   ioStarter,
+  selfStarter,
   pythonStarter,
   pythonWasmStarter,
   rStarter,
@@ -208,4 +212,6 @@ export const starterTemplates = [
   diagramsStarter,
   dartStarter,
   flutterStarter,
+  latexStarter,
+  typstStarter,
 ];

@@ -110,7 +110,11 @@ export const codeiumProviderUrl = /* @__PURE__ */ getUrl(
   '@live-codes/monaco-codeium-provider@0.2.2/dist/index.js',
 );
 
-export const codeMirrorBaseUrl = /* @__PURE__ */ getUrl('@live-codes/codemirror@0.4.6/build/');
+export const codeMirrorBaseUrl = /* @__PURE__ */ getUrl('@live-codes/codemirror@0.4.7/build/');
+
+export const codemirrorLegacyModesBaseUrl = /* @__PURE__ */ getUrl(
+  '@codemirror/legacy-modes@6.5.5/mode/',
+);
 
 export const codemirrorMinimapUrl = /* @__PURE__ */ getUrl(
   '@replit/codemirror-minimap@0.5.2/dist/index.js',
@@ -343,6 +347,10 @@ export const keystoneJsWasmUrl = /* @__PURE__ */ getUrl(
   '@alexaltea/keystone-js@0.9.2/dist/keystone.wasm',
 );
 
+export const latexBaseUrl = /* @__PURE__ */ getUrl('latex.js@0.13.1/dist/');
+
+export const latexUrl = /* @__PURE__ */ getUrl('latex.js@0.13.1/dist/latex.js');
+
 export const liquidJsUrl = /* @__PURE__ */ getUrl('liquidjs@10.30.0/dist/liquid.browser.min.js');
 
 export const localforageUrl = /* @__PURE__ */ getUrl('localforage@1.10.0/dist/localforage.min.js');
@@ -382,7 +390,7 @@ export const monacoBaseUrl = /* @__PURE__ */ getUrl('@live-codes/monaco-editor@0
 export const monacoEmacsUrl = /* @__PURE__ */ getUrl('monaco-emacs@0.3.0/dist/monaco-emacs.js');
 
 export const monacoLanguagesBaseUrl = /* @__PURE__ */ getUrl(
-  '@live-codes/monaco-languages@0.3.16/dist/',
+  '@live-codes/monaco-languages@0.3.18/dist/',
 );
 
 export const monacoThemesBaseUrl = /* @__PURE__ */ getUrl('monaco-themes@0.4.4/themes/');
@@ -512,6 +520,8 @@ export const wasmRustcBaseUrl = /* @__PURE__ */ getUrl('@live-codes/wasm-rustc@0
 
 export const scalaWasmBaseUrl = /* @__PURE__ */ getUrl('@live-codes/scala-wasm@0.1.2/');
 
+export const selfBaseUrl = /* @__PURE__ */ getUrl('@live-codes/self@0.1.0/');
+
 export const snackbarUrl = /* @__PURE__ */ getUrl('@snackbar/core@1.7.0/dist/snackbar.css');
 
 export const swiftWasmBaseUrl = /* @__PURE__ */ getUrl('@live-codes/swift-wasm@0.1.0/');
@@ -556,6 +566,16 @@ export const twigUrl = /* @__PURE__ */ getUrl('twig@1.17.1/twig.min.js');
 
 export const typescriptVersion = '5.9.3';
 export const typescriptUrl = getUrl(`typescript@${typescriptVersion}/lib/typescript.js`);
+
+export const typstUrl = /* @__PURE__ */ getUrl(
+  '@myriaddreamin/typst.ts@0.7.0/dist/esm/contrib/all-in-one-lite.bundle.js',
+);
+export const typstCompilerWasmUrl = /* @__PURE__ */ getUrl(
+  '@myriaddreamin/typst-ts-web-compiler@0.7.0/pkg/typst_ts_web_compiler_bg.wasm',
+);
+export const typstRendererWasmUrl = /* @__PURE__ */ getUrl(
+  '@myriaddreamin/typst-ts-renderer@0.7.0/pkg/typst_ts_renderer_bg.wasm',
+);
 
 export const unicornJsX86Url = /* @__PURE__ */ getUrl(
   '@alexaltea/unicorn-js@2.1.4/dist/unicorn_x86.js',

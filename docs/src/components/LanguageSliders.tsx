@@ -34,6 +34,8 @@ export default function Sliders() {
       { name: 'mjml', title: 'MJML' },
       { name: 'diagrams', title: 'Diagrams' },
       { name: 'richtext', title: 'Rich Text' },
+      { name: 'latex', title: 'LaTeX' },
+      { name: 'typst', title: 'Typst' },
     ],
     style: [
       { name: 'css', title: 'CSS' },
@@ -132,6 +134,7 @@ export default function Sliders() {
       { name: 'fennel', title: 'Fennel' },
       { name: 'julia', title: 'Julia' },
       { name: 'io', title: 'Io' },
+      { name: 'self', title: 'Self' },
       { name: 'tcl', title: 'Tcl' },
       { name: 'ada-wasm', title: 'Ada (Wasm)' },
       { name: 'pascal', title: 'Pascal' },

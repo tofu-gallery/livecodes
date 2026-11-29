@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "قالب Kotlin"
   },
+  "templates.starter.latex": {
+    "translation": "قالب LaTeX"
+  },
   "templates.starter.lit": {
     "translation": "قالب Lit"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "قالب Scheme"
   },
+  "templates.starter.self": {
+    "translation": "قالب Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "قالب shadcn/ui"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "قالب TypeScript"
+  },
+  "templates.starter.typst": {
+    "translation": "قالب Typst"
   },
   "templates.starter.v-wasm": {
     "translation": "قالب V"

@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "شروع کننده Kotlin"
   },
+  "templates.starter.latex": {
+    "translation": "شروع کننده LaTeX"
+  },
   "templates.starter.lit": {
     "translation": "شروع کننده Lit"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "شروع کننده Scheme"
   },
+  "templates.starter.self": {
+    "translation": "شروع کننده Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "شروع کننده shadcn/ui"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "شروع کننده تایپ‌اسکریپت"
+  },
+  "templates.starter.typst": {
+    "translation": "شروع کننده Typst"
   },
   "templates.starter.v-wasm": {
     "translation": "شروع کننده V"

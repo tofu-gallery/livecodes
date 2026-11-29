@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Kotlin Başlangıç"
   },
+  "templates.starter.latex": {
+    "translation": "LaTeX Başlangıç"
+  },
   "templates.starter.lit": {
     "translation": "Lit Başlangıç"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme Başlangıç"
   },
+  "templates.starter.self": {
+    "translation": "Self Başlangıç"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui Başlangıç"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "TypeScript Başlangıç"
+  },
+  "templates.starter.typst": {
+    "translation": "Typst Başlangıç"
   },
   "templates.starter.v-wasm": {
     "translation": "V Başlangıç"

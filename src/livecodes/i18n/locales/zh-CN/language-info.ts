@@ -284,6 +284,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Kotlin 官方网站</2> </1> <3> <4>Kotlin 文档</4> </3> <5> <6>在 Y 分钟内学习 X，其中 X=Kotlin</6> </5> <7> <8>LiveCodes 文档</8> </7> <9> <10>加载启动模板</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'LaTeX 是一个用于技术和科学文档的高质量排版系统。LiveCodes 使用 LaTeX.js 在浏览器中将 LaTeX 编译为 HTML。',
+    link: '<1> <2>LaTeX 官方网站</2> </1> <3> <4>LaTeX 文档</4> </3> <5> <6>LaTeX.js GitHub 仓库</6> </5> <7> <8>LiveCodes 文档</8> </7> <9> <10>加载入门模板</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: '只多了一点点内容的 CSS。',
     link: '<1><2>Less 官方网站</2></1> <3> <4>在 Y 分钟内学习 X，其中 X=less</4> </3>',
@@ -515,6 +520,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass 官方网站</2></1> <3> <4>Sass 文档</4> </3> <5> <6>SCSS 语法</6> </5> <7> <8>在 Y 分钟内学习 X，其中 X=Sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: '基于原型的编程语言 <1>Self</1>，由它的解释器的 TypeScript 实现于浏览器中运行。程序会将输出打印到控制台。',
+    link: '<1> <2>Self 官方网站</2> </1> <3> <4>Self 的 GitHub 仓库</4> </3> <5> <6>npm 上的 @live-codes/self</6> </5> <7> <8>LiveCodes 文档</8> </7> <9> <10>加载入门模板</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: '用于构建用户界面的声明式、高效且灵活的 JavaScript 库。',
     link: '<1><2>官方网站</2></1> <3><4>文档</4></3> <5> <6>LiveCodes 文档</6> </5> <7> <8>加载启动模板（TSX）</8> </7>',
@@ -588,6 +598,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'JavaScript 的类型化超集。',
     link: '<1> <2>官方网站</2> </1> <3> <4>TypeScript 文档</4> </3> <5> <6>在 Y 分钟内学习 X，其中 X=TypeScript</6> </5> <7> <8>加载启动模板</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst 是一个全新的基于标记的排版系统，它力图在功能上媲美 LaTeX，同时更易于学习和使用。',
+    link: '<1> <2>Typst 官方网站</2> </1> <3> <4>Typst 文档</4> </3> <5> <6>typst.ts GitHub 仓库</6> </5> <7> <8>LiveCodes 文档</8> </7> <9> <10>加载入门模板</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: '在 WebAssembly 上运行的 V 编译器。',

@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Kotlin شروعاتی"
   },
+  "templates.starter.latex": {
+    "translation": "LaTeX شروعاتی"
+  },
   "templates.starter.lit": {
     "translation": "لٹ شروعاتی"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "اسکیم شروعاتی"
   },
+  "templates.starter.self": {
+    "translation": "Self شروعاتی"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui شروعاتی"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "ٹائپ اسکرپٹ شروعاتی"
+  },
+  "templates.starter.typst": {
+    "translation": "Typst شروعاتی"
   },
   "templates.starter.v-wasm": {
     "translation": "V شروعاتی"

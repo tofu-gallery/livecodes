@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Iniciante Kotlin"
   },
+  "templates.starter.latex": {
+    "translation": "Iniciante LaTeX"
+  },
   "templates.starter.lit": {
     "translation": "Iniciante Lit"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Iniciante Scheme"
   },
+  "templates.starter.self": {
+    "translation": "Iniciante Self"
+  },
   "templates.starter.shadcnui": {
     "translation": "Modelo inicial shadcn/ui"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "Iniciante TypeScript"
+  },
+  "templates.starter.typst": {
+    "translation": "Iniciante Typst"
   },
   "templates.starter.v-wasm": {
     "translation": "Iniciante V"

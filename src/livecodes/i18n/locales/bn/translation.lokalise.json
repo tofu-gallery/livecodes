@@ -2067,6 +2067,9 @@
   "templates.starter.kotlin": {
     "translation": "Kotlin স্টার্টার"
   },
+  "templates.starter.latex": {
+    "translation": "LaTeX স্টার্টার"
+  },
   "templates.starter.lit": {
     "translation": "Lit স্টার্টার"
   },
@@ -2175,6 +2178,9 @@
   "templates.starter.scheme": {
     "translation": "Scheme স্টার্টার"
   },
+  "templates.starter.self": {
+    "translation": "Self স্টার্টার"
+  },
   "templates.starter.shadcnui": {
     "translation": "shadcn/ui স্টার্টার"
   },
@@ -2204,6 +2210,9 @@
   },
   "templates.starter.typescript": {
     "translation": "TypeScript স্টার্টার"
+  },
+  "templates.starter.typst": {
+    "translation": "Typst স্টার্টার"
   },
   "templates.starter.v-wasm": {
     "translation": "V স্টার্টার"

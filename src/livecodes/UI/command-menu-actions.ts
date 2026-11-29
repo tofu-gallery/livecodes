@@ -298,6 +298,7 @@ export const getCommandMenuActions = ({
         'nim-wasm',
         'janet-wasm',
         'io',
+        'self',
         'python',
         'python-wasm',
         'r',
@@ -359,6 +360,8 @@ export const getCommandMenuActions = ({
         'diagrams',
         'dart',
         'flutter',
+        'latex',
+        'typst',
       ).map((template) => ({
         id: 'Starter template: ' + template,
         title: window.deps.translateString('commandMenu.template', 'Template') + ': ' + template,

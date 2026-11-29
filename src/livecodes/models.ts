@@ -216,6 +216,7 @@ export type ScriptType =
   | 'text/nim-wasm'
   | 'text/janet-wasm'
   | 'text/io'
+  | 'text/self'
   | 'text/fortran-wasm'
   | 'text/d-wasm'
   | 'text/cobol-wasm'
@@ -307,7 +308,8 @@ export type TemplateAlias =
   | 'mzn'
   | 'crystal'
   | 'odin'
-  | 'dartlang';
+  | 'dartlang'
+  | 'tex';
 
 export type Template = Pick<ContentConfig, 'title' | 'markup' | 'style' | 'script'> &
   Partial<ContentConfig> & {

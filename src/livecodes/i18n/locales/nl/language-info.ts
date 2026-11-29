@@ -288,6 +288,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Kotlin officiële website</2> </1> <3> <4>Kotlin documentatie</4> </3> <5> <6>Leer X in Y minuten, waarbij X=Kotlin</6> </5> <7> <8>LiveCodes documentatie</8> </7> <9> <10>Startsjabloon laden</10> </9>',
     name: 'Kotlin',
   },
+  latex: {
+    desc: 'LaTeX is een hoogwaardig zetsysteem voor technische en wetenschappelijke documenten. LiveCodes compileert LaTeX met LaTeX.js in de browser naar HTML.',
+    link: '<1> <2>LaTeX officiële website</2> </1> <3> <4>LaTeX-documentatie</4> </3> <5> <6>LaTeX.js GitHub-repository</6> </5> <7> <8>LiveCodes-documentatie</8> </7> <9> <10>Starterssjabloon laden</10> </9>',
+    name: 'LaTeX',
+  },
   less: {
     desc: 'Het is CSS, met net iets meer.',
     link: '<1><2>Less officiële website</2></1> <3> <4>Leer X in Y minuten, waarbij X=less</4> </3>',
@@ -523,6 +528,11 @@ const languageInfo: I18nLangInfoTranslation = {
     link: '<1> <2>Sass officiële website</2> </1> <3> <4>Sass documentatie</4> </3> <5> <6>SCSS syntaxis</6> </5> <7> <8>Leer X in Y minuten, waarbij X=sass</8> </7>',
     name: 'SCSS',
   },
+  self: {
+    desc: "De op prototypes gebaseerde programmeertaal <1>Self</1>, in de browser uitgevoerd door een TypeScript-implementatie van zijn interpreter. Programma's schrijven hun uitvoer naar de console.",
+    link: '<1> <2>Officiële website van Self</2> </1> <3> <4>Self GitHub-repository</4> </3> <5> <6>@live-codes/self op npm</6> </5> <7> <8>LiveCodes-documentatie</8> </7> <9> <10>Startersjabloon laden</10> </9>',
+    name: 'Self',
+  },
   solid: {
     desc: 'Een declaratieve, efficiënte en flexibele JavaScript-bibliotheek voor het bouwen van gebruikersinterfaces.',
     link: '<1><2>Officiële website</2></1> <3><4>Documentatie</4></3> <5> <6>LiveCodes Documentatie</6> </5> <7> <8>Startsjabloon laden (TSX)</8> </7>',
@@ -596,6 +606,11 @@ const languageInfo: I18nLangInfoTranslation = {
     desc: 'Een getypeerde superset van JavaScript.',
     link: '<1> <2>Officiële website</2> </1> <3> <4>TypeScript documentatie</4> </3> <5> <6>Leer X in Y minuten, waarbij X=TypeScript</6> </5> <7> <8>Startsjabloon laden</8> </7>',
     name: 'TypeScript',
+  },
+  typst: {
+    desc: 'Typst is een nieuw op markup gebaseerd zetsysteem dat ontworpen is om net zo krachtig te zijn als LaTeX, maar veel eenvoudiger te leren en te gebruiken.',
+    link: '<1> <2>Typst officiële website</2> </1> <3> <4>Typst-documentatie</4> </3> <5> <6>typst.ts GitHub-repository</6> </5> <7> <8>LiveCodes-documentatie</8> </7> <9> <10>Starterssjabloon laden</10> </9>',
+    name: 'Typst',
   },
   'v-wasm': {
     desc: 'V-compiler die op WebAssembly draait.',

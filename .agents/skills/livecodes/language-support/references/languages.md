@@ -158,11 +158,19 @@ Enabled via `processors` config:
 | V (Wasm)                    | `v-wasm`, `v`, `vlang`, `wasm.v`, `vsh`                                             | V compiler in WASM                                    |
 | Janet (Wasm)                | `janet-wasm`, `janet`, `wasm.janet`                                                 | Janet interpreter (WASM)                              |
 | Io                          | `io`, `iolang`                                                                      | Io VM (WASM)                                          |
+| Self                        | `self`                                                                              | Self interpreter (TypeScript)                         |
 | Elixir (Wasm)               | `elixir-wasm`, `ex`, `exs`, `elixir`, `wasm.ex`                                     | Elixir compiler in WASM                               |
 | Erlang (Wasm)               | `erlang-wasm`, `erl`, `erlang`, `wasm.erl`                                          | Erlang runtime in WASM (AtomVM)                       |
 | Tcl                         | `tcl`                                                                               | Tcl interpreter                                       |
 | WebAssembly                 | `wat`, `wast`, `wasm`, `webassembly`                                                | WAT format                                            |
 | Assembly (Wasm)             | `assembly-wasm`, `assembly`, `asm`, `asm-wasm`, `x86`, `x86-64`, `nasm`, `wasm.asm` | Keystone + Unicorn (WASM), x86-64 assembly            |
+
+### Typesetting
+
+| Name  | Aliases               | Notes                  |
+| ----- | --------------------- | ---------------------- |
+| LaTeX | `latex`, `tex`, `ltx` | LaTeX.js (HTML output) |
+| Typst | `typst`, `typ`        | Typst compiler (WASM)  |
 
 ### Data & Logic Languages
 
